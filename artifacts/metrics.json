@@ -1,0 +1,14 @@
+{
+  "n_train": 800,
+  "n_test": 200,
+  "models": {
+    "logistic_regression_baseline": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "calibrated_linear_svc": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    }
+  }
+}
